@@ -1,84 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prime+ Coaching</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142846;background:#fff7e8}
-header,footer{background:linear-gradient(90deg,#142846,#6a1b9a);color:white;padding:18px 5%}
-header,nav,.brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-header{justify-content:space-between;border-bottom:5px solid #ffb300}
-.logo{width:76px;height:76px;object-fit:cover;background:white;border-radius:50%;border:3px solid #ffb300}
-nav a{color:white;text-decoration:none;font-weight:700}
-main{max-width:1050px;margin:auto;padding:24px 16px}
-.hero{background:linear-gradient(135deg,#142846,#6a1b9a,#ff5722);color:white;padding:clamp(24px,5vw,56px);border-radius:24px;box-shadow:0 12px 30px #0003;text-align:center}
-.hero .logo{width:130px;height:130px}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:12px 0}
-button,.btn{background:linear-gradient(90deg,#ffb300,#ff9800);color:#142846;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;margin:4px}
-section{margin:28px 0}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
-.card,form,.panel{background:white;border-radius:18px;padding:20px;box-shadow:0 6px 18px #0002}
-.card{color:white}
-.card:nth-child(1){background:linear-gradient(135deg,#ff9800,#ff5722)}
-.card:nth-child(2){background:linear-gradient(135deg,#009688,#00bcd4)}
-.card:nth-child(3){background:linear-gradient(135deg,#6a1b9a,#e91e63)}
-.card:nth-child(4){background:linear-gradient(135deg,#1565c0,#00acc1)}
-.card:nth-child(5){background:linear-gradient(135deg,#2e7d32,#8bc34a)}
-.card:nth-child(6){background:linear-gradient(135deg,#c62828,#ff9800)}
-.card:nth-child(7){background:linear-gradient(135deg,#283593,#7b1fa2)}
-.card strong{font-size:24px}
-form{display:grid;gap:14px;border-top:8px solid #ff9800}
-label{display:grid;gap:5px;font-weight:600}
-input,select,textarea{width:100%;padding:12px;border:2px solid #ffcc80;border-radius:10px;font:inherit;background:#fffdf7}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142846;background:#fff7e8}
+header,footer{background:linear-gradient(90deg,#142846,#6a1b9a);color:#fff;padding:18px 5%}
+header,.brand,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:5px solid #ffb300}
+.logo{width:76px;height:76px;object-fit:cover;border-radius:50%;border:3px solid #ffb300;background:#fff}
+nav a{color:#fff;font-weight:700;text-decoration:none}main{max-width:1050px;margin:auto;padding:24px 16px}
+.hero{background:linear-gradient(135deg,#142846,#6a1b9a,#ff5722);color:#fff;padding:36px 20px;border-radius:24px;text-align:center}
+.hero .logo{width:130px;height:130px}h1{font-size:clamp(30px,5vw,50px);margin:12px 0}
+.btn,button{background:linear-gradient(90deg,#ffb300,#ff9800);color:#142846;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:800;text-decoration:none;display:inline-block;margin:4px;cursor:pointer}
+section{margin:28px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card,form,.panel{background:#fff;border-radius:18px;padding:20px;box-shadow:0 6px 18px #0002}.card{color:#fff}
+.card:nth-child(1){background:linear-gradient(135deg,#ff9800,#ff5722)}.card:nth-child(2){background:linear-gradient(135deg,#009688,#00bcd4)}
+.card:nth-child(3){background:linear-gradient(135deg,#6a1b9a,#e91e63)}.card:nth-child(4){background:linear-gradient(135deg,#1565c0,#00acc1)}
+.card:nth-child(5){background:linear-gradient(135deg,#2e7d32,#8bc34a)}.card:nth-child(6){background:linear-gradient(135deg,#c62828,#ff9800)}
+.card:nth-child(7){background:linear-gradient(135deg,#283593,#7b1fa2)}.card strong{font-size:24px}
+form{display:grid;gap:14px;border-top:8px solid #ff9800}label{display:grid;gap:5px;font-weight:600}
+input,select,textarea{width:100%;padding:12px;border:2px solid #ffcc80;border-radius:10px;font:inherit}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-#summary{background:#fff3e0;padding:14px;border-radius:10px;font-weight:700}
-#receipt{display:none}
+#summary{background:#fff3e0;padding:14px;border-radius:10px;font-weight:700}#receipt{display:none}
 @media print{header,footer,main{display:none!important}#receipt{display:block!important;padding:20px}}
-</style>
-</head>
-<body>
-<header>
-<div class="brand"><img class="logo" alt="Prime+ Coaching logo">
-<div><strong style="font-size:22px">Prime+ Coaching</strong><br>New Area, Rafiganj</div></div>
-<nav><a href="#batches">Batches</a><a href="#director">Director</a><a href="#admission">Admission</a></nav>
-</header>
+</style></head><body>
+<header><div class="brand"><img class="logo" alt="logo"><div><strong style="font-size:22px">Prime+ Coaching</strong><br>New Area, Rafiganj</div></div>
+<nav><a href="#batches">Batches</a><a href="#director">Director</a><a href="#admission">Admission</a></nav></header>
 <main>
-<div class="hero">
-<img class="logo" alt="Prime+ Coaching logo">
-<h1>Build strong concepts. Aim higher.</h1>
+<div class="hero"><img class="logo" alt="logo"><h1>Build strong concepts. Aim higher.</h1>
 <p>Practise every week with focused teaching and doubt support.</p>
-<a class="btn" href="#admission">Apply for Admission</a>
-<a class="btn" href="https://wa.me/918521045097">WhatsApp</a>
-</div>
+<a class="btn" href="#admission">Apply for Admission</a><a class="btn" href="https://wa.me/918521045097">WhatsApp</a></div>
 <section id="batches"><h2>Explore Batches</h2><div class="cards" id="batchCards"></div></section>
-<section id="director" class="panel">
-<h2>Meet the Director</h2><strong>Tunu IITian Sir</strong>
-<p>IIT Dhanbad alumnus with 5+ years of teaching experience, focused on conceptual learning and student guidance.</p>
-<h3>Why Prime+?</h3><p>Weekly tests · Interview preparation · Doubt support · Smart TV learning · Free library · RO water</p>
-</section>
-<section id="admission">
-<form id="apply">
-<div class="brand"><img class="logo" alt="Coaching logo">
-<div><h2 style="margin:0">Student Admission Form</h2><span>Prime+ Coaching</span></div></div>
-<h3>01 · Student Details</h3>
-<div class="fields">
+<section id="director" class="panel"><h2>Meet the Director</h2><strong>Tunu IITian Sir</strong>
+<p>IIT Dhanbad alumnus with 5+ years of teaching experience.</p>
+<h3>Why Prime+?</h3><p>Weekly tests · Doubt support · Smart TV learning · Free library · RO water</p></section>
+<section id="admission"><form id="apply">
+<div class="brand"><img class="logo" alt="logo"><div><h2 style="margin:0">Student Admission Form</h2>Prime+ Coaching</div></div>
+<h3>01 · Student Details</h3><div class="fields">
 <label>Full name<input name="Student" required></label>
 <label>Date of birth<input name="DOB" type="date" required></label>
 <label>School name<input name="School" required></label>
 <label>Class<select name="Class" id="classSelect" required></select></label>
-<label>Batch<select name="Batch" id="batchSelect" required></select></label>
-</div>
-<div id="summary"></div>
-<h3>02 · Parent / Guardian Details</h3>
-<div class="fields">
+<label>Batch<select name="Batch" id="batchSelect" required></select></label></div>
+<div id="summary"></div><h3>02 · Parent Details</h3><div class="fields">
 <label>Parent name<input name="Parent" required></label>
-<label>Mobile number<input name="Mobile" type="tel" pattern="[6-9][0-9]{9}" maxlength="10" required></label>
-</div>
-<label>Residential address<textarea name="Address" required></textarea></label>
-<button type="submit">Create Admission Form</button>
-</form>
-<div id="confirmation" class="panel" hidden><h3>Admission form ready</h3><p id="admissionId"></p><button id="print" type="button">Print / Save as PDF</button></div>
-</section>
-<footer><strong>Prime+ Coaching</strong><br>New Area, Rafiganj, Bihar<br><a style="color:white" href="tel:+918521045
+<label>Mobile number<input name="Mobile" type="tel" pattern="[6-9][0-9]{9}" maxlength="10" required></label></div>
+<label>Address<textarea name="Address" required></textarea></label>
+<button type="submit">Create Admission Form</button></form>
+<div id="confirmation" class="panel" hidden><h3>Admission form ready</h3><p id="admissionId"></p>
+<button id="print" type="button">Print / Save as PDF</button></div></section>
+<footer><strong>Prime+ Coaching</strong><br>New Area, Rafiganj, Bihar<br>
+<a style="color:#fff" href="tel:+918521045097">Call +91 85210 45097</a></footer>
+</main><div id="receipt"></div>
+<script>
+const LOGO="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUV
